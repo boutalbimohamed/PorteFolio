@@ -41,11 +41,3 @@ Après chaque modification de `content.js`, republiez simplement le dossier.
 ## Dépannage
 Page blanche après une modification ? Il manque probablement un guillemet ou une virgule dans `content.js` : annulez la dernière modification et réessayez. Une apostrophe dans un texte est autorisée ; un guillemet doit s'écrire `\"`.
 
-## Héberger sur un téléphone (Termux, ex. Galaxy S7)
-1. Copiez le dossier `portfolio` dans Termux (ex. `~/portfolio`). Une fois : `termux-setup-storage`, puis `cp -r ~/storage/downloads/portfolio ~/`.
-2. Installez Python (une seule fois) : `pkg install python`  (ou `pkg install nodejs` si Node est déjà votre outil).
-3. Lancez : `cd ~/portfolio && bash serve.sh`
-4. Le script affiche l'adresse, par exemple `http://192.168.1.25:8080` : ouvrez-la depuis n'importe quel appareil connecté au **même Wi-Fi**.
-5. Arrêt : `Ctrl + C`.
-
-Conseils : désactivez l'optimisation de batterie pour Termux, branchez le téléphone, et installez l'app Termux:API pour garder le téléphone éveillé (`termux-wake-lock` est appelé automatiquement). Ce mode convient au prototypage et à la démonstration sur réseau privé, pas à un site public : pour cela, utilisez Netlify ou GitHub Pages.
