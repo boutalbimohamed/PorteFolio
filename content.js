@@ -34,17 +34,16 @@ window.SITE = {
     photo: ""                        // ex. "assets/photo.jpg" (laisser vide = pas de photo)
   },
 
-  ccontact: {
+  contact: {
     email: "boutalbimoh97@gmail.com",
     phone: "+213 6 59 43 59 87",     // laisser "" pour masquer
     location: "Algérie / Algeria",   // laisser "" pour masquer
     cv: "",                          // ex. "assets/cv.pdf" (vide = bouton masqué)
     links: [                         // url vide "" = lien masqué
-      { label: "LinkedIn", url: "https://www.linkedin.com/in/boutalbi-mohamed/" },
+      { label: "LinkedIn", url: "" },
       { label: "GitHub",   url: "" }
     ]
   },
-
 
   /* ------------------------------ 3. PARCOURS ------------------------------ */
   // Ajoutez / supprimez des blocs { ... }. N'inventez rien : laissez les crochets
